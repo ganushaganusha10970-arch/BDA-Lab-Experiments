@@ -1,0 +1,5 @@
+Laptop,15
+Mobile,26
+Tablet,9
+Laptop,12
+Mobile,30

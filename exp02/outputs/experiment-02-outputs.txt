@@ -1,0 +1,32 @@
+EXPERIMENT 02 - HDFS FILE MANAGEMENT
+1. CREATE HDFS DIRECTORY AND UPLOAD FILES
+Found 2 items
+-rw-r--r--   1 anusha supergroup         20 2026-12-31 12:28 /user/anusha/exp02/feb.txt
+-rw-r--r--   1 anusha supergroup         20 2026-12-31 12:28 /user/anusha/exp02/jan.txt
+2. APPEND EXTRA DATA TO FEBRUARY FILE
+Laptop,15
+Mobile,26
+Tablet,9
+3. MERGE HDFS FILES INTO A LOCAL FILE
+Laptop,15
+Mobile,26
+Tablet,9
+Laptop,12
+Mobile,30
+4. CHANGE FILE PERMISSIONS TO 640
+Found 2 items
+-rw-r--r--   1 anusha supergroup         29 2026-12-31 12:28 /user/anusha/exp02/feb.txt
+-rw-r-----   1 anusha supergroup         20 2026-12-31 12:28 /user/anusha/exp02/jan.txt
+5. CHECK DISK USAGE AND FILE COUNT
+29  /user/anusha/exp02/feb.txt
+20  /user/anusha/exp02/jan.txt
+           1            2                 49 /user/anusha/exp02
+6. DISPLAY FILE STATISTICS
+feb.txt 29 1 134217728 2026-12-31 06:58:49
+7. CHECKSUM AND FILE EXISTENCE
+/user/anusha/exp02/feb.txt	MD5-of-0MD5-of-512CRC32C	000002000000000000000000406f01c8918cc1cb649317a55ec2bbaf
+File exists
+8. DISPLAY LAST PART OF FILE
+Laptop,15
+Mobile,26
+Tablet,9

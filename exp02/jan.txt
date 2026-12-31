@@ -1,0 +1,2 @@
+Laptop,12
+Mobile,30
