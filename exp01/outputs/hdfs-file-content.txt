@@ -1,0 +1,10 @@
+101,Arun Kumar,IT,55000,Chennai
+102,Priya Sharma,HR,42000,Bengaluru
+103,Karthik Raja,IT,68000,Chennai
+104,Meena Devi,Finance,51000,Coimbatore
+105,Rahul Verma,Sales,39000,Hyderabad
+106,Divya Lakshmi,IT,72000,Bengaluru
+107,Suresh Babu,Finance,61000,Chennai
+108,Anitha Raj,HR,46000,Madurai
+109,Vignesh Mohan,Sales,45000,Chennai
+110,Kavya Nair,IT,59000,Hyderabad

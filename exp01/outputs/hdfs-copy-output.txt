@@ -1,0 +1,6 @@
+EXPERIMENT 01 - HDFS FILE COPY
+1. Create backup directory
+2. Copy employees.csv
+3. Verify copied file
+Found 1 items
+-rw-r--r--   1 anusha supergroup        360 2026-12-31 12:06 /user/anusha/exp01/backup/emp_copy.csv

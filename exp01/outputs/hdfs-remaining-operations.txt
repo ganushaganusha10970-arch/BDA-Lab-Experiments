@@ -1,0 +1,16 @@
+EXPERIMENT 01 - REMAINING HDFS OPERATIONS
+========================================
+1. Rename backup file
+2. Verify renamed file
+Found 1 items
+-rw-r--r--   1 anusha supergroup        360 2026-12-31 12:06 /user/anusha/exp01/backup/emp_2026.csv
+3. Download renamed file
+4. Compare original and downloaded files
+Files exp01/employees.csv and exp01/outputs/emp_2026_downloaded.csv are identical
+5. Delete temporary HDFS backup file
+Deleted /user/anusha/exp01/backup/emp_2026.csv
+6. Delete backup directory
+Deleted /user/anusha/exp01/backup
+7. Final HDFS directory listing
+drwxr-xr-x   - anusha supergroup          0 2026-12-30 10:50 /user/anusha/exp01/input
+-rw-r--r--   1 anusha supergroup        360 2026-12-30 10:50 /user/anusha/exp01/input/employees.csv

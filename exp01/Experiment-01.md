@@ -243,3 +243,19 @@ It specifies the number of copies of each data block maintained by HDFS. In this
 ---
 
 **EXPERIMENT 01 — COMPLETED**
+
+## 11. EXPERIMENT QUESTION AND OUTPUT EVIDENCE
+
+**Question:** Perform basic file-management operations in HDFS using Hadoop command-line interface, including directory creation, file uploading, listing, reading, copying, renaming, downloading, comparison and deletion.
+
+### Output Evidence
+
+The following files contain the actual execution outputs:
+
+- [HDFS File Contents](outputs/hdfs-file-content.txt)
+- [HDFS Verification](outputs/hdfs-verification.txt)
+- [HDFS Copy Output](outputs/hdfs-copy-output.txt)
+- [HDFS Remaining Operations](outputs/hdfs-remaining-operations.txt)
+- [Downloaded Dataset](outputs/emp_2026_downloaded.csv)
+
+**Verification:** All 10 employee records were retained, and the original and downloaded CSV files were identical.
