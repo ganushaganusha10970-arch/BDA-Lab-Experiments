@@ -1,0 +1,18 @@
+=== STEP 1: COMPILE JAVA PROGRAM ===
+=== STEP 2: CREATE JAR FILE ===
+added manifest
+adding: HdfsFileOps.class(in = 3808) (out= 1865)(deflated 51%)
+=== STEP 3: EXECUTE HDFS JAVA PROGRAM ===
+Directory created : true
+File written      : /user/anusha/exp03/message.txt
+---- File contents ----
+Welcome to the Big Data laboratory
+This file was written with the HDFS Java API
+---- File status ----
+Name          : message.txt
+Length        : 80 bytes
+Block size    : 134217728
+Replication   : 1
+Owner         : anusha
+File deleted  : true
+Still exists  : false
