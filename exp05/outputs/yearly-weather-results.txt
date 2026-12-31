@@ -1,0 +1,4 @@
+2012	days=366 max=34.4 C min=-3.3 C rain=1226.0 mm
+2013	days=365 max=33.9 C min=-7.1 C rain=828.0 mm
+2014	days=365 max=35.6 C min=-6.0 C rain=1232.8 mm
+2015	days=365 max=35.0 C min=-3.8 C rain=1139.2 mm

@@ -1,0 +1,89 @@
+=== STEP 1: COMPILE MAPREDUCE PROGRAM ===
+=== STEP 2: CREATE JAR ===
+added manifest
+adding: WeatherStats$WeatherReducer.class(in = 2270) (out= 1024)(deflated 54%)
+adding: WeatherStats.class(in = 1567) (out= 856)(deflated 45%)
+adding: WeatherStats$WeatherMapper.class(in = 2021) (out= 837)(deflated 58%)
+=== STEP 3: UPLOAD DATASET TO HDFS ===
+=== STEP 4: VERIFY HDFS DATASET ===
+Found 1 items
+-rw-r--r--   1 anusha supergroup      47838 2026-12-31 13:17 /user/anusha/exp05/input/seattle-weather.csv
+=== STEP 5: RUN MAPREDUCE JOB ===
+26/12/31 13:17:44 INFO client.RMProxy: Connecting to ResourceManager at /0.0.0.0:8032
+26/12/31 13:17:44 WARN mapreduce.JobResourceUploader: Hadoop command-line option parsing not performed. Implement the Tool interface and execute your application with ToolRunner to remedy this.
+26/12/31 13:17:44 INFO input.FileInputFormat: Total input files to process : 1
+26/12/31 13:17:45 INFO mapreduce.JobSubmitter: number of splits:1
+26/12/31 13:17:46 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1798698591167_0001
+26/12/31 13:17:46 INFO conf.Configuration: resource-types.xml not found
+26/12/31 13:17:46 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/31 13:17:46 INFO resource.ResourceUtils: Adding resource type - name = memory-mb, units = Mi, type = COUNTABLE
+26/12/31 13:17:46 INFO resource.ResourceUtils: Adding resource type - name = vcores, units = , type = COUNTABLE
+26/12/31 13:17:48 INFO impl.YarnClientImpl: Submitted application application_1798698591167_0001
+26/12/31 13:17:48 INFO mapreduce.Job: The url to track the job: http://AnushaG.:8088/proxy/application_1798698591167_0001/
+26/12/31 13:17:48 INFO mapreduce.Job: Running job: job_1798698591167_0001
+26/12/31 13:17:54 INFO mapreduce.Job: Job job_1798698591167_0001 running in uber mode : false
+26/12/31 13:17:54 INFO mapreduce.Job:  map 0% reduce 0%
+26/12/31 13:17:58 INFO mapreduce.Job:  map 100% reduce 0%
+26/12/31 13:18:02 INFO mapreduce.Job:  map 100% reduce 100%
+26/12/31 13:18:02 INFO mapreduce.Job: Job job_1798698591167_0001 completed successfully
+26/12/31 13:18:02 INFO mapreduce.Job: Counters: 49
+	File System Counters
+		FILE: Number of bytes read=29764
+		FILE: Number of bytes written=479711
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=47968
+		HDFS: Number of bytes written=203
+		HDFS: Number of read operations=6
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+	Job Counters 
+		Launched map tasks=1
+		Launched reduce tasks=1
+		Data-local map tasks=1
+		Total time spent by all maps in occupied slots (ms)=1477
+		Total time spent by all reduces in occupied slots (ms)=1408
+		Total time spent by all map tasks (ms)=1477
+		Total time spent by all reduce tasks (ms)=1408
+		Total vcore-milliseconds taken by all map tasks=1477
+		Total vcore-milliseconds taken by all reduce tasks=1408
+		Total megabyte-milliseconds taken by all map tasks=1512448
+		Total megabyte-milliseconds taken by all reduce tasks=1441792
+	Map-Reduce Framework
+		Map input records=1462
+		Map output records=1461
+		Map output bytes=26836
+		Map output materialized bytes=29764
+		Input split bytes=130
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=4
+		Reduce shuffle bytes=29764
+		Reduce input records=1461
+		Reduce output records=4
+		Spilled Records=2922
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=83
+		CPU time spent (ms)=1160
+		Physical memory (bytes) snapshot=536125440
+		Virtual memory (bytes) snapshot=3808522240
+		Total committed heap usage (bytes)=295698432
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=47838
+	File Output Format Counters 
+		Bytes Written=203
+=== STEP 6: DISPLAY YEARLY WEATHER STATISTICS ===
+2012	days=366 max=34.4 C min=-3.3 C rain=1226.0 mm
+2013	days=365 max=33.9 C min=-7.1 C rain=828.0 mm
+2014	days=365 max=35.6 C min=-6.0 C rain=1232.8 mm
+2015	days=365 max=35.0 C min=-3.8 C rain=1139.2 mm
