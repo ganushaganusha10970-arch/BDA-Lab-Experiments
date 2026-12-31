@@ -1,0 +1,22 @@
+EXPERIMENT 07 - PIG LATIN VERIFICATION
+======================================
+Pig Version:
+Apache Pig version 0.17.0 (r1797386) 
+compiled Jun 02 2017, 15:41:58
+
+Local-mode department results:
+IT,4,63500.0,72000
+Finance,2,56000.0,61000
+HR,2,44000.0,46000
+Sales,2,42000.0,45000
+
+Hadoop MapReduce department results:
+IT,4,63500.0,72000
+Finance,2,56000.0,61000
+HR,2,44000.0,46000
+Sales,2,42000.0,45000
+
+HDFS output location:
+Found 2 items
+-rw-r--r--   1 anusha supergroup          0 2026-12-31 14:04 /user/anusha/dept_summary/_SUCCESS
+-rw-r--r--   1 anusha supergroup         84 2026-12-31 14:04 /user/anusha/dept_summary/part-r-00000
