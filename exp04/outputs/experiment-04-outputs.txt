@@ -1,0 +1,63 @@
+EXPERIMENT 04 - WEBHDFS REST API
+================================
+1. CREATE HDFS DIRECTORY
+{"boolean":true}
+2. CREATE FILE - FOLLOW NAME NODE REDIRECT
+HTTP/1.1 100 Continue
+
+HTTP/1.1 307 TEMPORARY_REDIRECT
+Cache-Control: no-cache
+Expires: Thu, 31 Dec 2026 07:31:19 GMT
+Date: Thu, 31 Dec 2026 07:31:19 GMT
+Pragma: no-cache
+Expires: Thu, 31 Dec 2026 07:31:19 GMT
+Date: Thu, 31 Dec 2026 07:31:19 GMT
+Pragma: no-cache
+X-FRAME-OPTIONS: SAMEORIGIN
+Set-Cookie: hadoop.auth="u=anusha&p=anusha&t=simple&e=1798738279200&s=jVOuVvtMQritjpfqkwFmhFxzIGDs16lb1WKBPdHf2nE="; Path=/; HttpOnly
+Location: http://AnushaG.:50075/webhdfs/v1/user/anusha/exp04/city.txt?op=CREATE&user.name=anusha&namenoderpcaddress=localhost:9000&createflag=&createparent=true&overwrite=true
+Content-Type: application/octet-stream
+Content-Length: 0
+
+HTTP/1.1 100 Continue
+
+HTTP/1.1 201 Created
+Location: hdfs://localhost:9000/user/anusha/exp04/city.txt
+Content-Length: 0
+Access-Control-Allow-Origin: *
+Connection: close
+
+
+3. READ FILE THROUGH WEBHDFS
+Chennai
+Coimbatore
+Madurai
+
+4. GET FILE STATUS
+{
+    "FileStatus": {
+        "accessTime": 1798702280131,
+        "blockSize": 134217728,
+        "childrenNum": 0,
+        "fileId": 16401,
+        "group": "supergroup",
+        "length": 27,
+        "modificationTime": 1798702280248,
+        "owner": "anusha",
+        "pathSuffix": "",
+        "permission": "755",
+        "replication": 1,
+        "storagePolicy": 0,
+        "type": "FILE"
+    }
+}
+
+5. RENAME FILE
+{"boolean":true}
+6. VERIFY RENAMED FILE
+Found 1 items
+-rwxr-xr-x   1 anusha supergroup         27 2026-12-31 13:01 /user/anusha/exp04/cities.txt
+7. DELETE HDFS DIRECTORY
+{"boolean":true}
+8. VERIFY DIRECTORY DELETION
+Directory successfully deleted
