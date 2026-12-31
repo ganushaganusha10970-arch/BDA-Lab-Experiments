@@ -1,0 +1,4 @@
+Books	units=7	revenue=3700
+Electronics	units=7	revenue=73696
+Fashion	units=6	revenue=6994
+Grocery	units=5	revenue=3510
